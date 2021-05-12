@@ -60,7 +60,7 @@ THEN I can see their avatar, cumulative score, and badges
 
 ### Database Structure
 
-![schema1.jpg](https://files.slack.com/files-pri/T01EXTZCZ44-F02296ZF9MW/schema1.jpg)
+![Visual of database structure](https://user-images.githubusercontent.com/11519585/117908771-06e6be80-b2a7-11eb-8eb0-5d52a75ab93d.png)
 
 **Major credits to Anagha** for creating this diagram of our database. We will have four tables:
 
@@ -77,7 +77,7 @@ The Game table will serve as a state, in the sense that a player will load up a 
 
 The Card table will contain the different cards that will exist in the decks. Important to note is the *difficulty* value, as it will range from 1-5, designating which difficulty "bin" they will belong to for each player. Cards will start at a value of 3, and they will go up by one if the user answers the Card correctly, or go down by one if the user answers the Card incorrectly. The graphic below demonstrates this concept:
 
-![img](https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Leitner_system_alternative.svg/1920px-Leitner_system_alternative.svg.png)
+![Periodic table of elements](https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Leitner_system_alternative.svg/1920px-Leitner_system_alternative.svg.png)
 
 As each card is answered correctly, they will move up a bin and will have a lower chance of appearing. The opposite true as well, as incorrectly answered cards will show up more frequently hammer in ideas to the user.
 
