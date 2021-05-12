@@ -2,19 +2,19 @@ This page serves as a reference for how our envisioned end product will look and
 
 ## Table of Contents
 
-- [User Story](user-story)
-- [Game Logic](game-logic)
-  - [Database Structure](database-structure)
-  - [Game Loop](game-loop)
-  - [Difficulty Value and Bins](difficulty-value-and-bins)
-- [Pages](pages)
-  - [Main](main)
-  - [Profile Page](profile-page)
-  - [Decks](decks)
-  - [Game](game)
-  - [Leaderboard](leaderboard)
-- [Resources](resources)
-- [Roles](roles)
+- [User Story](#user-story)
+- [Game Logic](#game-logic)
+  - [Database Structure](#database-structure)
+  - [Game Loop](#game-loop)
+  - [Difficulty Value and Bins](#difficulty-value-and-bins)
+- [Pages](#pages)
+  - [Main](#main)
+  - [Profile Page](#profile-page)
+  - [Decks](#decks)
+  - [Game](#game)
+  - [Leaderboard](#leaderboard)
+- [Resources](#resources)
+- [Roles](#roles)
 
 ## User Story
 
