@@ -60,7 +60,7 @@ THEN I can see their avatar, cumulative score, and badges
 
 ### Database Structure
 
-![Visual of database structure](https://user-images.githubusercontent.com/11519585/117908771-06e6be80-b2a7-11eb-8eb0-5d52a75ab93d.png)
+![Visual of database structure](https://user-images.githubusercontent.com/11519585/118373052-a1365300-b582-11eb-8503-591cf7a9bceb.png)
 
 **Major credits to Anagha** for creating this diagram of our database. We will have four tables:
 
